@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://viajati.github.io/sitemap.xml
